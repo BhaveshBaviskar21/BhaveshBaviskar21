@@ -1,6 +1,6 @@
 # Hi, I'm Bhavesh Baviskar 👋
 
-**Data Scientist · AI Engineer · Software Engineer** based in Messina, Italy
+**Data Scientist · AI Engineer · Software Engineer** · Open to roles in Italy and India
 
 I build AI-driven applications end to end: from data analysis and machine-learning models to LLM agents, REST APIs and full-stack web apps. I like turning messy real-world problems into working systems, and I care about measuring results honestly and writing code other people can run.
 
